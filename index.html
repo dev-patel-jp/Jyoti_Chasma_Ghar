@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jayoti Chashmghar | Luxury Eyewear Collection</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Loader -->
+    <div id="loader" class="loader">
+        <div class="loader-spinner"></div>
+        <div class="loader-text">Loading Luxury Collection...</div>
+    </div>
+
+    <!-- Header -->
+    <header>
+        <div class="top-left">
+            <a href="https://wa.me/918490990816" target="_blank">
+                <i class="fab fa-whatsapp"></i> WhatsApp
+            </a>
+            <a href="tel:+919000000000">
+                <i class="fas fa-phone"></i> Contact Us
+            </a>
+        </div>
+        <div class="logo">
+            <img src="image/logo.png" alt="Jayoti Chashmghar Logo">
+        </div>
+    </header>
+
+    <!-- Hero Section - Luxury Redesign -->
+    <section class="hero">
+        <div class="hero-background"></div>
+        <div class="hero-content">
+            <h1 class="hero-title">JYOTI CHASMA GHAR</h1>
+            <h2 class="hero-subtitle">Elegance Redefined</h2>
+            <p class="hero-description">Discover our exclusive collection of premium eyewear crafted for those who appreciate the finer things in life. Each piece is a masterpiece of design and quality.</p>
+            <div class="hero-buttons">
+                <a href="#products" class="hero-btn hero-primary">Explore Collection</a>
+                <a href="https://wa.me/918490990816?text=I'm%20interested%20in%20your%20luxury%20eyewear%20collection" class="hero-btn hero-secondary">Book Consultation</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    
+
+    <!-- Search and Filter -->
+    <div class="search-container">
+        <input type="text" id="searchBar" placeholder="Search for frames, brands, colors..." class="search-bar" onkeyup="searchProducts()">
+        <button class="search-btn" onclick="searchProducts()">
+            <i class="fas fa-search"></i>
+        </button>
+    </div>
+
+    <nav>
+        <button class="filter-btn" onclick="filterProducts('all')">All Products</button>
+        <button class="filter-btn" onclick="filterProducts('frame')">Frames</button>
+        <button class="filter-btn" onclick="filterProducts('sunglasses')">Sunglasses</button>
+    </nav>
+
+    <!-- Products Section -->
+    <div class="products-container" id="products">
+        <h2 class="section-title">Our Exclusive Collection</h2>
+        <div class="products" id="productList"></div>
+    </div>
+
+
+    <section class="features">
+        <div class="features-container">
+            <div class="feature">
+                <div class="feature-icon">
+                    <i class="fas fa-gem"></i>
+                </div>
+                <h3 class="feature-title">Premium Quality</h3>
+                <p class="feature-description">Our eyewear is crafted from the finest materials with meticulous attention to detail, ensuring durability and comfort.</p>
+            </div>
+            <div class="feature">
+                <div class="feature-icon">
+                    <i class="fas fa-palette"></i>
+                </div>
+                <h3 class="feature-title">Exclusive Designs</h3>
+                <p class="feature-description">Each frame in our collection is a unique work of art, designed to make a statement and elevate your style.</p>
+            </div>
+            <div class="feature">
+                <div class="feature-icon">
+                    <i class="fas fa-eye"></i>
+                </div>
+                <h3 class="feature-title">Perfect Vision</h3>
+                <p class="feature-description">Combining style with functionality, our eyewear provides optimal vision clarity and protection for your eyes.</p>
+            </div>
+        </div>
+    </section>
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>Jayoti Chashmghar</h3>
+                <p>We offer a curated collection of luxury eyewear for discerning individuals who appreciate exceptional quality and sophisticated design.</p>
+                <div class="social-links">
+                    <a href="https://www.facebook.com/profile.php?id=61579106590069&mibextid=ZbWKwL" target="_blank">
+                        <i class="fab fa-facebook-f"></i>
+                    </a>
+                    <a href="https://www.instagram.com/jyoti_chasma_ghar_?igsh=MW13Y3BkMWw4NzZzbw==" target="_blank">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+                </div>
+            </div>
+            <div class="footer-section">
+                <h3>Contact Us</h3>
+                <p><i class="fas fa-map-marker-alt"></i> BK ROAD MEHSANA GUJRAT INDIA 384002</p>
+                <p><i class="fas fa-phone"></i> <a href="tel:+919000000000">+91 84909 90816</a></p>
+                <p><i class="fab fa-whatsapp"></i> <a href="https://wa.me/918490990816" target="_blank">+91 84909 90816</a></p>
+            </div>
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <a href="#products">Our Collection</a>
+                <a href="https://maps.app.goo.gl/vJZe4hndweMDZ4hNA" target="_blank">Find Us on Map</a>
+                <a href="https://wa.me/918490990816?text=I'm%20interested%20in%20your%20luxury%20eyewear%20collection" target="_blank">Book Consultation</a>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>&copy; 2025 Jayoti Chashmghar. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src = "script.js"></script>
+</body>
+</html>
